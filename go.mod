@@ -1,6 +1,6 @@
 module github.com/getAlby/lndhub.go
 
-go 1.20
+go 1.24.0
 
 // +heroku goVersion go1.17
 
@@ -215,7 +215,7 @@ require (
 	github.com/swaggo/echo-swagger v1.4.0
 	github.com/swaggo/swag v1.16.1
 	golang.org/x/net v0.11.0 // indirect
-	golang.org/x/time v0.3.0
+	golang.org/x/time v0.14.0
 	golang.org/x/tools v0.10.0 // indirect
 	google.golang.org/genproto v0.0.0-20230629202037-9506855d4529 // indirect
 )
